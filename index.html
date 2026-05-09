@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Family Gym | Haz la Diferencia</title>
+    <meta name="description" content="The Family Gym - Gimnasio de elite en Pampatar, Isla de Margarita.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://the-family-gym.vercel.app/">
+    <meta property="og:title" content="The Family Gym | Haz la Diferencia">
+    <meta property="og:description" content="Gimnasio boutique en Pampatar. Entrena con los mejores.">
+    <meta property="og:image" content="https://the-family-gym.vercel.app/assets/og-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://the-family-gym.vercel.app/assets/og-preview.jpg">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="bg-scene"></div>
+    <div class="particles">
+        <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <button class="share-btn" id="share-btn" aria-label="Compartir">
+                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+            </button>
+
+            <header class="profile-header">
+                <div class="logo-wrap">
+                    <div class="logo-glow"></div>
+                    <img src="assets/logo.png" alt="The Family Gym" class="logo-img">
+                </div>
+
+                <h1 class="gym-name">The Family Gym</h1>
+                <p class="gym-tagline">HAZ LA DIFERENCIA</p>
+                <p class="gym-handle">@thefamilygym.mgta</p>
+                <p class="gym-bio">
+                    Cada familia tiene una historia.<br>
+                    ¡Empieza la tuya hoy con nosotros!<br>
+                    Pesas · Máquinas · Entrenadores Certificados<br>
+                    📍 Calle Antonio Díaz, Pampatar
+                </p>
+
+                <div class="social-row">
+                    <a href="#" onclick="openWA('Hola The Family Gym! 💪'); return false;" class="social-icon si-wa" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/thefamilygym.mgta/" target="_blank" class="social-icon si-ig" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@thefamily.gym" target="_blank" class="social-icon si-tt" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </header>
+
+            <main class="links-section">
+
+                <!-- 1. Inscríbete - DESTACADO -->
+                <a href="#" onclick="openWA('Hola The Family Gym, quiero inscribirme y comenzar mi entrenamiento 💪🔥'); return false;"
+                    class="link-btn highlight-btn" id="btn-inscribirse">
+                    <div class="btn-icon"><i class="fa-solid fa-user-plus"></i></div>
+                    <span class="btn-text">Inscríbete Ahora</span>
+                    <i class="fa-solid fa-chevron-right btn-arrow"></i>
+                </a>
+
+                <!-- 2. Mensualidad y Planes -->
+                <a href="#" onclick="openWA('Hola The Family Gym, quisiera consultar la mensualidad y los planes de entrenamiento 🏋️‍♂️'); return false;"
+                    class="link-btn" id="btn-planes">
+                    <div class="btn-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                    <span class="btn-text">Mensualidad y Planes de Entrenamiento</span>
+                    <i class="fa-solid fa-chevron-right btn-arrow"></i>
+                </a>
+
+                <!-- 3. Instagram -->
+                <a href="https://www.instagram.com/thefamilygym.mgta/" target="_blank" class="link-btn" id="btn-ig">
+                    <div class="btn-icon ic-ig"><i class="fa-brands fa-instagram"></i></div>
+                    <span class="btn-text">Síguenos en Instagram</span>
+                    <i class="fa-solid fa-chevron-right btn-arrow"></i>
+                </a>
+
+                <!-- 4. TikTok -->
+                <a href="https://www.tiktok.com/@thefamily.gym" target="_blank" class="link-btn" id="btn-tt">
+                    <div class="btn-icon ic-tt"><i class="fa-brands fa-tiktok"></i></div>
+                    <span class="btn-text">Síguenos en TikTok</span>
+                    <i class="fa-solid fa-chevron-right btn-arrow"></i>
+                </a>
+
+                <!-- 5. Ubícanos (Google Maps) -->
+                <a href="https://maps.app.goo.gl/9oNdYzHpmvcCa1uN9" target="_blank" class="link-btn" id="btn-maps">
+                    <div class="btn-icon ic-map"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <span class="btn-text">Ubícanos</span>
+                    <i class="fa-solid fa-chevron-right btn-arrow"></i>
+                </a>
+
+                <!-- 6. Buzón de Sugerencias -->
+                <a href="#" onclick="openWA('Hola The Family Gym, tengo una sugerencia para ustedes 📝'); return false;"
+                    class="link-btn" id="btn-sugerencias">
+                    <div class="btn-icon ic-msg"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <span class="btn-text">Buzón de Sugerencias</span>
+                    <i class="fa-solid fa-chevron-right btn-arrow"></i>
+                </a>
+
+                <!-- 7. Reseña 5 Estrellas -->
+                <a href="https://search.google.com/local/writereview?placeid=ChIJHdfWovOPMYwRVAi51AYR4hI"
+                    target="_blank" class="link-btn review-btn" id="btn-review">
+                    <div class="btn-icon ic-star"><i class="fa-solid fa-star"></i></div>
+                    <span class="btn-text">⭐ Déjanos una Reseña de 5 Estrellas</span>
+                    <i class="fa-solid fa-chevron-right btn-arrow"></i>
+                </a>
+
+            </main>
+
+            <footer class="page-footer">
+                <a href="https://picodeweb.vercel.app" target="_blank" class="picode-badge">
+                    Hecho con <span class="heart">❤</span> por <b>PICode</b>
+                </a>
+            </footer>
+
+        </div>
+    </div>
+
+    <script>
+        function openWA(msg) {
+            const encoded = encodeURIComponent(msg);
+            window.open('https://wa.me/5804248940623?text=' + encoded, '_blank');
+        }
+
+        const shareBtn = document.getElementById('share-btn');
+        shareBtn.addEventListener('click', async () => {
+            if (navigator.share) {
+                try { await navigator.share({ title: 'The Family Gym', url: window.location.href }); } catch(e){}
+            } else {
+                navigator.clipboard.writeText(window.location.href);
+                shareBtn.innerHTML = '<i class="fa-solid fa-check"></i>';
+                setTimeout(() => { shareBtn.innerHTML = '<i class="fa-solid fa-arrow-up-from-bracket"></i>'; }, 2000);
+            }
+        });
+    </script>
+</body>
+</html>
